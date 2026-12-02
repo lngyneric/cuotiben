@@ -791,6 +791,18 @@ var SEED=[
  answer:'4/5. cos(I) = adjacent / hypotenuse = HI / GI = 64/80 = 4/5. The 48/80 = 0.6 is sin(I) (opposite / hypotenuse), not cos.',
  principle:'For cos, first fix the angle, then take ITS adjacent side over the hypotenuse. Opposite over hypotenuse is sin. Mixing them up gives the other angle’s cosine.',
  note:'IXL 45J 11-01 #1. The triangle is a 3-4-5 scaled by 16 (48-64-80).'},
+{id:'ig-45',src:'igmath',subject:'IGMath',tag:'Frequency Density / reading the grid',kind:'mistake',mastered:false,createdAt:1796215080270,
+ question:'The histogram shows the number of emails received by each student in a school. Use it to complete the table. The bars have frequency densities 8, 3.6, 4.4, 2.2 and 2 for the classes 0 < x ≤ 5, 5 < x ≤ 10, 10 < x ≤ 25, 25 < x ≤ 35 and 35 < x ≤ 60. How many students received more than 10 but at most 25 emails?',
+ myAnswer:'FD 5, so 5 × 15 = 75 students.',
+ answer:'66 students. The bar top sits 2 small squares above the 4 line, and each small square is 0.2, so FD = 4.4. Frequency = 4.4 × 15 = 66.',
+ principle:'On a frequency-density histogram, read the bar height off the grid exactly — count the small squares (here each one is 0.2). Then Frequency = Frequency Density × Class Width.',
+ note:'Frequency Density 1, Q3 (emails). Same mistake on two more rows: 5 < x ≤ 10 read as FD 4 (correct 3.6, 18 students) and 25 < x ≤ 35 read as FD 3 (correct 2.2, 22 students).'},
+{id:'ig-46',src:'igmath',subject:'IGMath',tag:'Frequency Density / density vs frequency',kind:'mistake',mastered:false,createdAt:1796215080270,
+ question:'The histogram gives information about the weights of some potatoes. The bar for 0–30 g has frequency density 1 potato per gram. How many of the potatoes weigh 30 grams or less?',
+ myAnswer:'0.3 grams',
+ answer:'30 potatoes. Frequency = Frequency Density × Class Width = 1 × 30 = 30. The answer is a count of potatoes, not a weight.',
+ principle:'Frequency density is not the frequency. Always multiply by the class width to get the count — and check the units: a "how many" question needs a number of items, never grams.',
+ note:'Frequency Density 1, Q4(a) (potatoes). Part (b): more than 45 g is 23 + 72 = 95 potatoes (bars 45–55 and 55–100).'},
 ];
 var cards=load();
 (function(){
